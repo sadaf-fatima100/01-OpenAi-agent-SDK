@@ -1,8 +1,5 @@
 
 
----
-
-````markdown
 # Creating My Personal MathAgent AI
 
 I created my own personal AI agent using the **OpenAI Agents SDK** in Google Colab.  
